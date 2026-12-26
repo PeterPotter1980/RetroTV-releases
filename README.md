@@ -7,9 +7,9 @@ manager and one-tap emulator downloads.
 
 ## Download
 
-**[Get the latest APK](https://github.com/tdater/RetroTV-releases/releases/latest)** (under *Assets*).
+**[Get the latest APK](https://github.com/PeterPotter1980/RetroTV-releases/releases/latest)** (under *Assets*).
 
-**[See everything it does](https://tdater.github.io/RetroTV-releases/)**
+**[See everything it does](https://peterpotter1980.github.io/RetroTV-releases/)**
 
 ## Install
 
