@@ -1,0 +1,15 @@
+{
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "redirect_uris": [
+    "http://127.0.0.1/callback"
+  ],
+  "client_name": "T3 Code",
+  "client_id": "https://raw.githubusercontent.com/PeterPotter1980/RetroTV-releases/main/t3-elevenlabs-client-metadata.json",
+  "response_types": [
+    "code"
+  ]
+}
